@@ -12,10 +12,4 @@
     <string name="telpon">Telpon</string>
     <string name="btn_submit">Submit</string>
     <string name="required_field">*Wajib diisi semua</string>
-    <string name="delete">Hapus</string>
-    <string name="attention">Perhatian!</string>
-    <string name="tanya">Apakah Anda yakin ingin menghapus data ini?</string>
-    <string name="yes">Ya</string>
-    <string name="no">Tidak</string>
-    <string name="data_tidak_ditemukan">Data siswa tidak ditemukan</string>
 </resources>
