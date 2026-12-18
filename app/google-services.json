@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577321822164",
+    "project_id": "upiproject-4a28b",
+    "storage_bucket": "upiproject-4a28b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577321822164:android:2c550817eb79352cbc1841",
+        "android_client_info": {
+          "package_name": "com.example.praktikum11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd7qi_f-YCEapav0WXAS3mP8YNkGqfyRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
